@@ -19,10 +19,7 @@ Here are some ideas to get you started:
 
 <img width="35%" align="right" alt="Github" src="https://user-images.githubusercontent.com/48678280/88862734-4903af80-d201-11ea-968b-9c939d88a37c.gif" />
 
-I'm a computer science student who is passionate about solving problems, optimizing solutions and writing code.
 
-- 🔭 I’m currently a CSE student at Punjab Engineering College.
-- 📚 I’m currently working on problem solving and development skills.
 - 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/raghav-sharma-0b8785270/)
 - [![An image of @raghavs1304's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/raghavs1304)](https://holopin.io/@raghavs1304)
 
